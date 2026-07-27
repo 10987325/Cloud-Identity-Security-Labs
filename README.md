@@ -151,6 +151,18 @@ Through this project I gained practical experience with:
 
 ---
 
+## 🚀 Next Learning Goals
+
+This project is part of my cybersecurity learning roadmap.
+
+Upcoming projects include:
+
+- Microsoft Sentinel (SIEM)
+- Microsoft Defender XDR
+- Microsoft Intune
+- Microsoft Purview
+- Advanced Identity Protection
+
 ## 👨‍💻 Author
 
 **Faraz Kachelo**
