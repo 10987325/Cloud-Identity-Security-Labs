@@ -77,7 +77,7 @@ This exercise improved my understanding of identity monitoring and cloud securit
 
 ### Microsoft Entra ID Sign-in Logs
 
-![Sign-in Logs](../screenshots/01-Sign-In-Logs.png)
+<img width="1366" height="569" alt="Sign-In-Logs" src="https://github.com/user-attachments/assets/14b6ebc4-293c-402c-b5e3-158c9d5251c3" />
 
 ---
 
