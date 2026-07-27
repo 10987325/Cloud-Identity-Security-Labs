@@ -1,5 +1,11 @@
 # ☁️ Cloud Identity Security Labs (Microsoft Entra ID)
 
+![Platform](https://img.shields.io/badge/Platform-Microsoft%20Entra%20ID-blue)
+
+![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
+
+![Documentation](https://img.shields.io/badge/Documentation-Complete-success)
+
 A hands-on Microsoft Entra ID home lab demonstrating Identity and Access Management (IAM) concepts used in enterprise cloud environments.
 
 This repository documents my practical learning journey through Microsoft Entra ID, covering authentication, authorization, identity management, application identity, and security monitoring.
