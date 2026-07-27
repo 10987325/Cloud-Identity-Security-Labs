@@ -1,175 +1,153 @@
-# Cloud Identity & Security Labs 🚀
+# ☁️ Cloud Identity Security Labs (Microsoft Entra ID)
 
-Welcome to my hands-on cybersecurity learning portfolio.
+A hands-on Microsoft Entra ID home lab demonstrating Identity and Access Management (IAM) concepts used in enterprise cloud environments.
 
-This repository documents my practical labs, experiments, and learning journey in **Identity Security, Cloud Security, Network Security, and Security Operations**.
-
-My goal is to build practical skills for roles related to:
-
-- Identity and Access Management (IAM)
-- Cloud Security
-- Security Operations (SOC)
-- Cybersecurity Engineering
-
+This repository documents my practical learning journey through Microsoft Entra ID, covering authentication, authorization, identity management, application identity, and security monitoring.
 
 ---
 
-# 👨‍💻 About This Repository
+## 📌 Project Objectives
 
-This repository contains my hands-on cybersecurity labs and technical documentation.
-
-I focus on learning through:
-
-- Building practical home labs
-- Configuring security technologies
-- Investigating security events
-- Documenting my learning process
-
-
----
-
-# 🛡️ Microsoft Entra ID - Identity Security Labs
-
-## Completed Topics
-
-✅ Microsoft Entra Tenant Setup
-
-✅ User Management
-
-✅ Security Groups
-
-✅ Role-Based Access Control (RBAC)
-
-✅ Authentication vs Authorization
-
-✅ Multi-Factor Authentication (MFA)
-
-✅ Sign-in Logs Analysis
-
-✅ App Registrations
-
-✅ Enterprise Applications
-
-✅ API Permissions
-
-✅ Application Consent
-
-✅ Client Secrets
-
-✅ Service Principals
-
+- Understand Identity and Access Management (IAM)
+- Explore Microsoft Entra ID administration
+- Configure authentication methods and Multi-Factor Authentication (MFA)
+- Learn Enterprise Applications and App Registrations
+- Understand Service Principals
+- Explore OAuth 2.0 and OpenID Connect (OIDC)
+- Learn Microsoft Graph fundamentals
+- Monitor Sign-in Logs and Audit Logs
+- Document hands-on learning using GitHub
 
 ---
 
-# 🔐 Skills Practiced
+## 🛠 Technologies Used
 
-## Identity & Access Management (IAM)
+- Microsoft Entra ID (Azure AD)
+- Microsoft Entra Admin Center
+- Microsoft Graph
+- OAuth 2.0
+- OpenID Connect (OIDC)
+- Multi-Factor Authentication (MFA)
+- Temporary Access Pass (TAP)
+- GitHub
+- Markdown
 
-- User identity management
-- Authentication and authorization
-- RBAC implementation
-- Least privilege access
-- Application identity management
-- Service principals
+---
 
+## 📚 Lab Documentation
 
-## Cloud Security
+| Lab | Description |
+|------|-------------|
+| 01 | Lab Overview |
+| 02 | Identity Fundamentals |
+| 03 | Authentication & Authorization |
+| 04 | Multi-Factor Authentication (MFA) |
+| 05 | Authentication Methods |
+| 06 | Enterprise Applications |
+| 07 | App Registrations & Service Principals |
+| 08 | OAuth 2.0, OIDC & Microsoft Graph |
+| 09 | Sign-in & Audit Logs |
+| 10 | Lessons Learned |
+
+---
+
+## 📂 Repository Structure
+
+```
+Cloud-Identity-Security-Labs
+│
+├── docs
+│   ├── 01-Lab-Overview.md
+│   ├── 02-Identity-Fundamentals.md
+│   ├── 03-Authentication-and-Authorization.md
+│   ├── 04-Multi-Factor-Authentication.md
+│   ├── 05-Authentication-Methods.md
+│   ├── 06-Enterprise-Applications.md
+│   ├── 07-App-Registrations-and-Service-Principals.md
+│   ├── 08-OAuth2-OIDC-and-Microsoft-Graph.md
+│   ├── 09-Sign-in-and-Audit-Logs.md
+│   └── 10-Lessons-Learned.md
+│
+├── screenshots
+│
+└── README.md
+```
+
+---
+
+## 📸 Screenshots
+
+| Screenshot | Description |
+|------------|-------------|
+| Authentication Methods | Microsoft Entra authentication configuration |
+| Sign-in Logs | Authentication monitoring |
+| Audit Logs | Administrative activity |
+| Enterprise Applications | Application management |
+| App Registrations | Application identity |
+
+---
+
+## 🎯 Skills Demonstrated
+
+### Identity & Access Management
 
 - Microsoft Entra ID
-- Cloud identity concepts
-- Secure application access
-- API permissions
-- Identity security monitoring
+- Authentication
+- Authorization
+- Multi-Factor Authentication (MFA)
+- Authentication Methods
+- Temporary Access Pass (TAP)
+- Enterprise Applications
+- App Registrations
+- Service Principals
+- OAuth 2.0
+- OpenID Connect (OIDC)
+- Microsoft Graph
+- Identity Monitoring
 
+### Security
 
-## Security Operations
-
-- Authentication log analysis
-- Security event investigation
-- Security monitoring concepts
-- Threat detection fundamentals
-
-
----
-
-# 🚧 Future Labs & Learning Roadmap
-
-## Microsoft Entra ID
-
-- Conditional Access Policies
-- Privileged Identity Management (PIM)
-- Identity Protection
-- Access Reviews
-
-
-## Network Security
-
-- FortiGate Firewall Labs
-- Firewall Policies
-- NAT Configuration
-- VPN Configuration
-- Security Profiles
-
-
-## Directory Services
-
-- Active Directory Labs
-- Domain Authentication
-- Group Policy
-
-
-## Cloud Security
-
-- Google Cloud IAM
-- Cloud Security Controls
-
-
-## SIEM & Monitoring
-
-- Splunk Security Labs
-- Wazuh SIEM
-- Threat Hunting
-
+- Sign-in Log Analysis
+- Audit Log Analysis
+- Identity Security
+- Access Control
+- Least Privilege
 
 ---
 
-# 🎯 Learning Focus
+## 💼 Enterprise Skills
 
-Currently focusing on:
+This project demonstrates practical knowledge of:
 
-**Identity & Access Management (IAM)**
-
-Developing practical skills in:
-
-- Microsoft Entra ID
-- Cloud Identity Security
-- Authentication Security
-- Access Management
+- Identity & Access Management (IAM)
+- Cloud Identity
+- Enterprise Authentication
+- Enterprise Authorization
+- Application Identity
+- Single Sign-On (SSO)
+- Passwordless Authentication
 - Security Monitoring
 
+---
+
+## 📖 Key Learning Outcomes
+
+Through this project I gained practical experience with:
+
+- Microsoft Entra ID administration
+- Identity lifecycle concepts
+- Cloud authentication
+- Enterprise application management
+- Application identities
+- Modern authentication protocols
+- Identity monitoring
+- Security best practices
 
 ---
 
-# 📚 Learning Approach
+## 👨‍💻 Author
 
-My cybersecurity learning approach:
+**Faraz Kachelo**
 
-1. Understand security concepts
-2. Perform hands-on labs
-3. Analyze results and logs
-4. Document findings
-5. Build practical security skills
-
-
----
-
-# 📌 Connect With Me
-
-## LinkedIn
-
-https://www.linkedin.com/in/faraz-kachelo-b180267a/
-
-
-## GitHub
-
-https://github.com/10987325
+- LinkedIn: https://linkedin.com/in/faraz-kachelo-b180267a
+- GitHub: https://github.com/10987325
